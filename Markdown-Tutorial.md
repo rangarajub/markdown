@@ -66,6 +66,144 @@ This is a Numbered List
 2. Item 2
 3. Item 3
 
+# Block Quote
+
+> This is block quote
+>> Nested quote
+
+# Ordered List
+
+1. First
+2. Second
+    1. Numbers
+    1. Don't Matter
+
+# Unordered List
+
+* Asterisks
+* List
+    * Is nested
++ Can also use + sign
+- Can also use - sign
+
+# Images
+
+![Alt](https://a.com)
+
+![Relative](/img.jpg)
+
+# Checklist extended
+
+- [ ] Must Include Space
+- [x] Completed
+
+# Tables extended
+
+|Name |Age|
+|---- |---|
+|Kyle |28 |
+|Sally|45 |
+|     |   |
+
+| Right | Center | Left |
+| ----: | :----: | :--- |
+| Kyle  | 28     | Hi   |
+| Sally | 45     | Bye  |
+|       |        |      |
+
+# Line Break
+
+Two spaces at the end of the line  
+creates a line break.
+Test it.
+
+# Links
+
+[Label](https://www.google.com)
+
+[Relative](/otherpage)
+
+[Id](#my-id)
+
+<https://www.google.com>
+
+https://www.google.com
+
+# Horizontal Rule
+
+Needs new lines in between
+---
+Can use asterisks or underscores
+***
+Must use atleast 3 but can use more
+____
+
+# Text Styling
+
+## Bold
+
+**This is bold text**
+
+__This is also bold text__
+
+
+## Italics
+
+_This is italicized text_
+
+*This is also italicized text*
+
+## Italics/Bold
+
+This is ***both bold and italicized***
+
+This is also ___both bold and italicized___
+
+## Strikethrough
+
+This is ~~Strikethrough~~
+
+## Highlighted
+
+This is ==highlighted== (Looks like it is not working)
+
+## Subscript
+
+H~2~O
+
+## Superscript
+
+X^2^
+
+## Emoji
+
+I am Happy :smile:
+
+# Code
+
+Inline code JS variable: `let x = 1` 
+
+# Code Block
+
+```js
+const x = 3
+let y = 4
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
