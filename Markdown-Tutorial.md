@@ -223,7 +223,13 @@ let y = 4
     GFM task list checkboxes (GitHub Flavored Markdown / some VS Code previews):
    - [x] Git basics & how Git works inside
 
-
+# Printing Borders and Coloured text - Ex. Difficulty Tag Easy, Medium and Hard
+1. A difficulty tag: `Easy` `Medium` `Hard`
+2. A difficulty tag: <span style="color: green;">Easy</span> <span style="color: orange;">Medium</span> <span style="color: red;">Hard</span>
+3. A difficulty tag:
+  <span style="color: #16a34a; border: 1px solid #16a34a; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Easy</span>
+  <span style="color: #ca8a04; border: 1px solid #ca8a04; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Medium</span>
+  <span style="color: #dc2626; border: 1px solid #dc2626; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Hard</span>
 
 
 
