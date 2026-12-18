@@ -230,6 +230,8 @@ let y = 4
   <span style="color: #16a34a; border: 1px solid #16a34a; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Easy</span>
   <span style="color: #ca8a04; border: 1px solid #ca8a04; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Medium</span>
   <span style="color: #dc2626; border: 1px solid #dc2626; border-radius: 12px; padding: 1px 8px; font-size: 0.85em;">Hard</span>
+4. A difficulty tag: ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) ![Medium](https://img.shields.io/badge/Medium-d97706?style=flat-square) ![Hard](https://img.shields.io/badge/Hard-dc2626?style=flat-square)
+5. A difficulty tag: 🟢 `Easy` 🟡 `Medium` 🔴 `Hard`
 
 
 
