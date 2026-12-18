@@ -189,12 +189,39 @@ Inline code JS variable: `let x = 1`
 const x = 3
 let y = 4
 ```
-# Special Characters (mdash)
+# Special Characters (mdash), —, U+2014
 1. Paste the direct character — into the md file
 2. HTML named entity: &mdash;
 3. HTML numeric entity: &#8212; or &#x2014;
-4. In VS Code using the Insert Unicode extension, Select Insert Unicode: Insert and type 2014. 
+4. In VS Code using the Insert Unicode extension, Select Insert Unicode: Insert and type 2014.
 
+# Printing Right Arrow, → U+2192
+1. In regular Markdown text (prose),
+    1. Direct character (simplest): Paste → directly into the .md file.
+    2. HTML named entity: &rarr; or &rightarrow;
+    3. HTML numeric entity: &#8594; or &#x2192;
+    4. Insert Unicode extension (VS Code): Ctrl+Shift+P → Insert Unicode: Insert → type 2192.
+    5. Windows 10 picker: Win + . → Ω (Symbols) tab.
+2. Inside a code block (`...` or ```)
+    Code blocks treat text literally, so &rarr; and &#8594; will not convert into an arrow.
+    Literal arrow: Paste → directly inside the block.
+    Plain ASCII fallback (best for CLI/diff/config portability): -> or -->
+3. In Mermaid diagrams
+    Inside labels/strings, → works directly when supported by your font, or you can use ASCII -> / --> for connectors.
+
+# Printing Tick, ✓ U+2713
+1. In regular Markdown text (prose),
+    1. Direct character (simplest): Paste ✓ directly into the .md file (just like in git_github_interview_questions.md).
+    2. HTML named entity: &check;
+    3. HTML Numeric entity: &#10003; or &#x2713;
+    4. Insert Unicode extension (VS Code): Ctrl+Shift+P → Insert Unicode: Insert → type 2713.
+    5. Windows 10 picker: Win + . → Ω (Symbols) tab.
+2. Inside a code block
+    Code blocks are literal, so &check; and &#10003; will not render as a checkmark—paste ✓ directly inside the block if you want the symbol itself.
+3. Heavy checkmark / checklist alternatives
+    Heavy checkmark (✔, U+2714): &#10004; or paste ✔.
+    GFM task list checkboxes (GitHub Flavored Markdown / some VS Code previews):
+   - [x] Git basics & how Git works inside
 
 
 
