@@ -189,7 +189,11 @@ Inline code JS variable: `let x = 1`
 const x = 3
 let y = 4
 ```
-
+# Special Characters (mdash)
+1. Paste the direct character — into the md file
+2. HTML named entity: &mdash;
+3. HTML numeric entity: &#8212; or &#x2014;
+4. In VS Code using the Insert Unicode extension, Select Insert Unicode: Insert and type 2014. 
 
 
 
